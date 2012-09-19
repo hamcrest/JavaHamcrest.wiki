@@ -3,3 +3,4 @@ Here are some projects that provide additional features and matchers
 * [Hamcrest Text Patterns](http://code.google.com/p/hamcrest-text-patterns/)
 * [Hamcrest Java Extras](https://github.com/sf105/hamcrest-java-extras) (currently only a couple of Json matchers)
 * [Hamcrest JSON](https://github.com/hertzsprung/hamcrest-json) (for comparing entire JSON documents)
+* [Hamcrest Date](https://github.com/modularit/hamcrest-date) (for comparing dates)
