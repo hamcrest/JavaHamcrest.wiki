@@ -5,3 +5,4 @@ Here are some projects that provide additional features and matchers
 * [Hamcrest JSON](https://github.com/hertzsprung/hamcrest-json) (for comparing entire JSON documents)
 * [Hamcrest Date](https://github.com/modularit/hamcrest-date) (for comparing dates)
 * [Hamcrest HAR](https://github.com/roydekleijn/har-assert) (for HTTP archive files)
+* [Hamcrest avro](https://github.com/Byhiras/avro-utils)
