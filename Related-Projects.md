@@ -6,3 +6,4 @@ Here are some projects that provide additional features and matchers
 * [Hamcrest Date](https://github.com/modularit/hamcrest-date) (for comparing dates)
 * [Hamcrest HAR](https://github.com/roydekleijn/har-assert) (for HTTP archive files)
 * [Hamcrest avro](https://github.com/Byhiras/avro-utils)
+* [Hamcrest 1.3 Utility Matchers](https://github.com/NitorCreations/matchers) (Java matchers like CollectionMatchers, MapMatchers, FieldMatcher, SerializableMatcher etc)
