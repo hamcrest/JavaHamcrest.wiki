@@ -7,3 +7,4 @@ Here are some projects that provide additional features and matchers
 * [Hamcrest HAR](https://github.com/roydekleijn/har-assert) (for HTTP archive files)
 * [Hamcrest avro](https://github.com/Byhiras/avro-utils)
 * [Hamcrest 1.3 Utility Matchers](https://github.com/NitorCreations/matchers) (Java matchers like CollectionMatchers, MapMatchers, FieldMatcher, SerializableMatcher etc)
+* [Hamcrest Querydsl](https://github.com/beloglazov/hamcrest-querydsl) (for checking query results: hasResultSize, hasColumnRange, hasColumnMax, hasColumnMin, hasColumnContainingAll, hasColumnContainingAny)
