@@ -7,7 +7,8 @@ When writing tests it is sometimes difficult to get the balance right between ov
 We'll start by writing a very simple JUnit 3 test, but instead of using JUnit's `assertEquals` methods, we use Hamcrest's `assertThat` construct and the standard set of matchers, both of which we statically import:
 
 ```java 
-import static org.hamcrest.MatcherAssert.assertThat; import static org.hamcrest.Matchers.*;
+import static org.hamcrest.MatcherAssert.assertThat; 
+import static org.hamcrest.Matchers.*;
 import junit.framework.TestCase;
 
 public class BiscuitTest extends TestCase { 
@@ -102,7 +103,9 @@ Hamcrest comes bundled with lots of useful matchers, but you'll probably find th
 Let's write our own matcher for testing if a double value has the value NaN (not a number). This is the test we want to write:
 
 ```java
-public void testSquareRootOfMinusOneIsNotANumber() { assertThat(Math.sqrt(-1), is(notANumber())); }
+public void testSquareRootOfMinusOneIsNotANumber() { 
+  assertThat(Math.sqrt(-1), is(notANumber())); 
+}
 ```
 
 And here's the implementation:
@@ -136,10 +139,10 @@ public class IsNotANumber extends TypeSafeMatcher {
 
 The `assertThat` method is a generic method which takes a Matcher parameterized by the type of the subject of the assertion. We are asserting things about Double values, so we know that we need a `Matcher<Double>`. For our Matcher implementation it is most convenient to subclass `TypeSafeMatcher`, which does the cast to a Double for us. We need only implement the `matchesSafely` method - which simply checks to see if the Double is NaN - and the `describeTo` method - which is used to produce a failure message when a test fails. Here's an example of how the failure message looks:
 
-```
+```java
 assertThat(1.0, is(notANumber()));
 
-fails with the message
+// fails with the message
 
 java.lang.AssertionError: Expected: is not a number got : <1.0>
 
