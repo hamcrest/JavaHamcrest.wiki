@@ -1,1 +1,0 @@
-This page has moved into the documentation at [http://hamcrest.org/JavaHamcrest/related](http://hamcrest.org/JavaHamcrest/related). If you wish to changes these, please issue a pull request against [/docs/related.md](https://github.com/hamcrest/JavaHamcrest/blob/master/docs/related.md)
